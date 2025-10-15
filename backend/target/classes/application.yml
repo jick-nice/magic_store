@@ -1,0 +1,81 @@
+server:
+  port: 8081
+  servlet:
+    context-path: /api
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/magic_store?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true&characterEncoding=utf-8
+    username: root
+    password: 123456
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+        format_sql: true    
+  mail:
+    host: smtp.qq.com
+    port: 465
+    username: magic_store@qq.com
+    password: bbzjexgyzxfrdbhc
+    protocol: smtps
+    default-encoding: UTF-8
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+            required: true
+          ssl:
+            enable: true
+            required: true
+          socketFactory:
+            port: 465
+            class: javax.net.ssl.SSLSocketFactory
+        debug: true
+  mvc:
+    cors:
+      allowed-origins: 
+        - "http://localhost:8080"
+        - "https://openapi.alipaydev.com"
+      allowed-methods: "GET,POST,PUT,DELETE,OPTIONS,HEAD"
+      allowed-headers: "*"
+      allow-credentials: false
+      max-age: 3600
+  http:
+    encoding:
+      charset: UTF-8
+      force: true
+      enabled: true
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+  output:
+    ansi:
+      enabled: always
+
+# 日志配置
+logging:
+  level:
+    root: INFO
+    com.magicstore: DEBUG
+    org.springframework.security: DEBUG
+    org.springframework.web: DEBUG
+    # 关闭 Hibernate SQL 日志
+    org.hibernate.SQL: OFF
+    org.hibernate.type.descriptor.sql: OFF
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+
+app:
+  file:
+    avatar-dir: uploads/avatars
+
+jwt:
+  secret: magicStoreSecretKey2025MagicStoreSecretKey2025MagicStoreSecretKey2025MagicStoreSecretKey2025MagicStoreSecretKey2025MagicStoreSecretKey2025

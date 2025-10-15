@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html body {
+    padding: 0;
+    margin: 0;
+}
+
+::-webkit-scrollbar {
+    display: none;
+}
+
+@font-face {
+    font-family: 'A';
+    /* 定义字体的名称 */
+    src: url('@/assets/fonts/JinBuTi.ttf') format('truetype');
+    /* 引入 .woff2 格式字体 */
+    /* 引入 .woff 格式字体 */
+    font-weight: normal;
+    /* 字体的粗细，normal 代表正常 */
+    font-style: normal;
+    /* 字体的样式，normal 代表正常 */
+}
+
+@font-face {
+    font-family: 'B';
+    /* 定义字体的名称 */
+    src: url('@/assets/fonts/GlowSansJ-Compressed-ExtraBold.otf') format('truetype');
+    /* 引入 .woff2 格式字体 */
+    /* 引入 .woff 格式字体 */
+    font-weight: normal;
+    /* 字体的粗细，normal 代表正常 */
+    font-style: normal;
+    /* 字体的样式，normal 代表正常 */
+}
+
+@font-face {
+    font-family: 'C';
+    /* 定义字体的名称 */
+    src: url('@/assets/fonts/标小智无界黑.ttf') format('truetype');
+    /* 引入 .woff2 格式字体 */
+    /* 引入 .woff 格式字体 */
+    font-weight: normal;
+    /* 字体的粗细，normal 代表正常 */
+    font-style: normal;
+    /* 字体的样式，normal 代表正常 */
+}
+
+@font-face {
+    font-family: 'D';
+    /* 定义字体的名称 */
+    src: url('@/assets/fonts/仓耳小丸子.ttf') format('truetype');
+    /* 引入 .woff2 格式字体 */
+    /* 引入 .woff 格式字体 */
+    font-weight: normal;
+    /* 字体的粗细，normal 代表正常 */
+    font-style: normal;
+    /* 字体的样式，normal 代表正常 */
+}
+
+@font-face {
+    font-family: 'E';
+    /* 定义字体的名称 */
+    src: url('@/assets/fonts/千图马克手写体.ttf') format('truetype');
+    /* 引入 .woff2 格式字体 */
+    /* 引入 .woff 格式字体 */
+    font-weight: normal;
+    /* 字体的粗细，normal 代表正常 */
+    font-style: normal;
+    /* 字体的样式，normal 代表正常 */
+}
